@@ -164,7 +164,7 @@ export function HumanAnatomyImage({
     const { width, height } = e.nativeEvent.layout;
     if (width <= 0 || height <= 0) return;
 
-    // Fit 3:2 image inside available container while preserving exact alignment
+    // Fit 3:4 portrait image inside available container while preserving exact alignment
     if (width / height > ASPECT) {
       setBox({ width: height * ASPECT, height });
     } else {
