@@ -58,7 +58,7 @@ function MainScreen() {
             <View style={styles.statusTextWrap}>
               <Text style={styles.eyebrow}>{activeInfo ? 'SELECTED MUSCLE' : 'EXPLORE MUSCLE GROUPS'}</Text>
               <Text numberOfLines={1} style={styles.viewTag}>
-                {activeInfo ? `${activeInfo.name} · ${activeInfo.anatomicalName}` : bodyView === 'front' ? 'Front anatomy' : 'Back anatomy'}
+                {activeInfo ? `${activeInfo.name} · ${activeInfo.anatomicalName}` : bodyView === 'front' ? 'Anterior view' : 'Posterior view'}
               </Text>
             </View>
           </View>
@@ -85,7 +85,7 @@ function MainScreen() {
         <View style={styles.quickHeader}>
           <View>
             <Text style={styles.quickLabel}>QUICK SELECT</Text>
-            <Text style={styles.quickSubLabel}>Browse {bodyView} muscle groups</Text>
+            <Text style={styles.quickSubLabel}>Explore {bodyView === 'front' ? 'anterior' : 'posterior'} muscles</Text>
           </View>
           <Text style={styles.countLabel}>{activeMuscles.length} GROUPS</Text>
         </View>
